@@ -25,7 +25,7 @@ Every document under `docs/`, grouped as a tutorial, how-to guides, reference, a
 | Document | What it is |
 |----------|------------|
 | [WHAT-A-RUN-SHOWS.md](WHAT-A-RUN-SHOWS.md) | What `make up` and `make smoke-ci` demonstrate, and what they do not. |
-| [FOR-EVALUATORS.md](FOR-EVALUATORS.md) | The v0.1.0 pin, and how to read a green run. |
+| [FOR-EVALUATORS.md](FOR-EVALUATORS.md) | The v0.1.2 pin, and how to read a green run. |
 | [PERSONA.md](PERSONA.md) | The clinic engineer this walkthrough is written for. |
 | [adr/0001-demo-scope.md](adr/0001-demo-scope.md) | Decision: a developer walkthrough, not a customer evaluation. |
 | [README.md](README.md) | This index. |
