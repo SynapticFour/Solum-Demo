@@ -6,4 +6,4 @@ services:
       context: ../Solum
       dockerfile: ../Solum-Demo/Dockerfile.sibling
       args:
-        RUST_VERSION: "1.91.1"
+        RUST_VERSION: "1.100"

@@ -1,6 +1,6 @@
 # Build Stage-1 sidecar from a local Solum checkout (compose context = ../Solum).
 # Used by: make up-sibling
-ARG RUST_VERSION=1.91.1
+ARG RUST_VERSION=1.100
 
 FROM rust:${RUST_VERSION}-bookworm AS builder
 

@@ -15,7 +15,7 @@ The posture is Solum's `dev-local` profile: ephemeral keys, and a capability lis
 - A customer evaluation, a hospital role model, or organisation sign-in. Those are in Solum's tests and in [SynapticFour-Showcase](https://github.com/SynapticFour/SynapticFour-Showcase), not in this Compose file.
 - Live HELIOS signing. The export is an envelope. [HELIOS](https://github.com/SynapticFour/HELIOS) is a separate program.
 - A certificate, a clinical pilot, or a production Kenya, Nigeria, or South Africa system.
-- That Solum's default branch is the pinned tag. The pin is v0.1.0. Solum's default branch is newer.
+- That Solum's default branch is the pinned tag. The pin is release v0.1.2. The default branch may be a documentation commit ahead of that tag.
 - Track B, the FHIR export, or the migration rehearsal. Those are `make smoke-h3`, `make smoke-fhir-ips`, and `make smoke-migration`, and they need a sibling Solum checkout. They are not `make smoke-ci`.
 
 A green `make smoke-ci` is a technical signal for this pinned tag on a laptop. It is not a certificate and not a clinical pilot.

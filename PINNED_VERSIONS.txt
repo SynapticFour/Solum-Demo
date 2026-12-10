@@ -3,9 +3,11 @@
 # must match; CI fails if they drift).
 
 # Product commit consumed by Dockerfile / docker-compose.yml
-# Tag v0.1.0 peels to b68a941ff1cc9a2406f25b27fed8f12368ebbf1b (do not cite a different peel).
-# Push Solum before `make up` on a clone that fetches from origin.
-Solum-ref=v0.1.0
+# Tag v0.1.2 peels to 8a0413975ffed403d489c0e5369a46d049703360.
+# This is the latest Solum release. Solum docs/BASELINE.md still names the
+# v0.1.0 freeze; this demo follows the release, not that freeze.
+# The default branch may be a documentation commit ahead of this tag.
+Solum-ref=v0.1.2
 
 # Optional local sibling build: `make up-sibling` (docker-compose.sibling.yml)
 # builds ../Solum instead of cloning Solum-ref — use while developing Solum+Demo
@@ -27,5 +29,5 @@ EHRBASE_POSTGRES_IMAGE=ehrbase/ehrbase-v2-postgres:16.2
 # Compose / Dockerfiles (see docs/IMAGE-PIN-POLICY.md)
 NGINX_IMAGE=nginx:1.27-alpine@sha256:65645c7bb6a0661892a8b03b89d0743208a18dd2f3f17a54ef4b76fb8e2f2a10
 PYTHON_IMAGE=python:3.12-slim-bookworm
-RUST_IMAGE=rust:1.91.1-bookworm
+RUST_IMAGE=rust:1.100-bookworm
 DEBIAN_IMAGE=debian:bookworm-slim
