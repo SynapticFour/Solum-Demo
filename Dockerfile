@@ -5,7 +5,7 @@
 #
 # Local sibling alternative: make up-sibling (Dockerfile.sibling + ../Solum).
 
-ARG SOLUM_REF=v0.1.2
+ARG SOLUM_REF=v0.1.3
 ARG RUST_VERSION=1.100
 
 FROM rust:${RUST_VERSION}-bookworm AS builder
@@ -14,7 +14,6 @@ RUN apt-get update \
     && apt-get install -y --no-install-recommends \
         ca-certificates \
         git \
-        libsodium-dev \
         pkg-config \
     && rm -rf /var/lib/apt/lists/*
 
@@ -37,7 +36,6 @@ RUN apt-get update \
     && apt-get install -y --no-install-recommends \
         ca-certificates \
         curl \
-        libsodium23 \
     && rm -rf /var/lib/apt/lists/* \
     && useradd --system --uid 10001 --home /nonexistent --shell /usr/sbin/nologin solum
 
