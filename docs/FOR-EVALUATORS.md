@@ -12,7 +12,7 @@ A green `make smoke-ci` is the Stage-1 consent and audit smoke on the pinned tag
 
 ## Pin
 
-`make up` follows Solum release **v0.1.2**, commit `8a0413975ffed403d489c0e5369a46d049703360`, in [PINNED_VERSIONS.txt](../PINNED_VERSIONS.txt). The same tag is the default `SOLUM_REF` in the `Dockerfile` and in `docker-compose.yml`. The builder image is `rust:1.100-bookworm`, because v0.1.2 does not compile on rustc 1.91.1. The default branch may be a documentation commit ahead of the tag. Solum `docs/BASELINE.md` still names the v0.1.0 freeze. `make up-sibling` builds a local Solum checkout and is a different binary.
+`make up` follows Solum release **v0.1.3**, commit `48e39bca149041a22353b8fafac2e750ed3557b1`, in [PINNED_VERSIONS.txt](../PINNED_VERSIONS.txt). The same tag is the default `SOLUM_REF` in the `Dockerfile` and in `docker-compose.yml`. The builder image is `rust:1.100-bookworm`, because v0.1.3 does not compile on rustc 1.91.1. The default branch may be a documentation commit ahead of the tag. Solum `docs/BASELINE.md` still names the v0.1.0 freeze. `make up-sibling` builds a local Solum checkout and is a different binary.
 
 ## Security of the demo posture
 
