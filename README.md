@@ -4,7 +4,7 @@ This demonstration runs a pinned Solum on a laptop so a person can see Stage-1 c
 
 For a manufacturer or an engineer who wants to watch that path, and for someone judging what the run is evidence of.
 
-**Status: No public status is recorded** for this demonstration. It follows [Solum](https://github.com/SynapticFour/Solum) release **v0.1.3** (`48e39bca149041a22353b8fafac2e750ed3557b1` in [PINNED_VERSIONS.txt](PINNED_VERSIONS.txt)). That tag is the latest release. The default branch may be a documentation commit ahead of it. The Stage-1 freeze in Solum `docs/BASELINE.md` still names v0.1.0; this demo follows the release.
+**Status: No public status is recorded** for this demonstration. It follows [Solum](https://github.com/SynapticFour/Solum) release **v0.1.4** (`84dbcde59478272ad809cd135613beac19b764bf` in [PINNED_VERSIONS.txt](PINNED_VERSIONS.txt)). That tag is the latest release. The default branch may be a documentation commit ahead of it. The Stage-1 freeze in Solum `docs/BASELINE.md` still names v0.1.0; this demo follows the release.
 
 ## What a run shows
 
