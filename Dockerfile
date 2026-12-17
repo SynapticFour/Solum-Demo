@@ -5,7 +5,7 @@
 #
 # Local sibling alternative: make up-sibling (Dockerfile.sibling + ../Solum).
 
-ARG SOLUM_REF=v0.1.4
+ARG SOLUM_REF=v0.1.5
 ARG RUST_VERSION=1.100
 
 FROM rust:${RUST_VERSION}-bookworm AS builder

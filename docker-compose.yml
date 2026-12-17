@@ -19,7 +19,7 @@ services:
       context: .
       dockerfile: Dockerfile
       args:
-        SOLUM_REF: ${SOLUM_REF:-v0.1.4}
+        SOLUM_REF: ${SOLUM_REF:-v0.1.5}
         RUST_VERSION: "1.100"
     environment:
       SOLUM_SIDECAR_TOKEN: ${SOLUM_SIDECAR_TOKEN:?set SOLUM_SIDECAR_TOKEN via .env}
