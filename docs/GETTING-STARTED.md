@@ -1,6 +1,6 @@
 # Getting started
 
-Prerequisites: Docker, `git`, `make`, `bash`, `python3`, and `curl`. A cold `make up` clones the pinned Solum tag and compiles `solum-sidecar` (Rust and libsodium inside the image). That build needs a network and takes several minutes the first time.
+Prerequisites: Docker, `git`, `make`, `bash`, `python3`, and `curl`. A cold `make up` clones the pinned Solum tag and compiles `solum-sidecar` (Rust inside the image). That build needs a network and takes several minutes the first time.
 
 ```bash
 git clone https://github.com/SynapticFour/Solum-Demo.git

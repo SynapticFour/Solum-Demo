@@ -47,8 +47,9 @@ probe="$(curl -sS -o /dev/null -w "%{http_code}" --max-time 5 "${HDR[@]}" -X POS
 [[ "$probe" == "200" || "$probe" == "201" || "$probe" == "204" || "$probe" == "409" ]] \
   || skip "no Track B CDR at $BASE (template HTTP $probe) — run: make up-h3 with ../Solum"
 
+# Since Solum v0.1.5 the consent scope also covers openEHR, FHIR and subject links.
 gcode="$(curl_json "$OUT/consent-grant.json" POST "$BASE/v1/consent/grant" "${HDR[@]}" \
-  -d "{\"actor\":\"$ACTOR\",\"capability\":[\"solum:consent:grant\"],\"subject\":\"$SUBJECT\",\"purpose\":\"$PURPOSE\",\"scope\":[\"patient_summary\"]}")"
+  -d "{\"actor\":\"$ACTOR\",\"capability\":[\"solum:consent:grant\"],\"subject\":\"$SUBJECT\",\"purpose\":\"$PURPOSE\",\"scope\":[\"clinical_cdr\",\"fhir_resource\",\"subject_link\"]}")"
 [[ "$gcode" == "200" || "$gcode" == "201" ]] \
   || fail "consent grant expected 200/201 got $gcode: $(cat "$OUT/consent-grant.json")"
 ok "consent grant for CDR/FHIR"
@@ -101,8 +102,9 @@ assert_json "$OUT/dual-write-link-cdr.json" 'd.get("dead_lettered") is True' \
   || fail "link_cdr=true must dead-letter (Solum refuses example compositions as patient data)"
 ok "dual-write link_cdr=true dead-lettered (refused example CDR)"
 
+# No patient in the query: Solum adds the filter on the EHR of $SUBJECT itself.
 aql_code="$(curl_json "$OUT/aql.json" POST "$BASE/v1/cdr/aql" "${HDR[@]}" --max-time 60 \
-  -d "{\"actor\":\"$ACTOR\",\"capability\":[\"solum:cdr:read\"],\"subject\":\"$SUBJECT\",\"purpose\":\"$PURPOSE\",\"q\":\"SELECT c/uid/value FROM EHR e CONTAINS COMPOSITION c WHERE '$SUBJECT'='$SUBJECT'\"}")"
+  -d "{\"actor\":\"$ACTOR\",\"capability\":[\"solum:cdr:read\"],\"subject\":\"$SUBJECT\",\"purpose\":\"$PURPOSE\",\"q\":\"SELECT c/uid/value FROM EHR e CONTAINS COMPOSITION c\"}")"
 [[ "$aql_code" == "200" ]] || fail "aql expected 200 got $aql_code: $(cat "$OUT/aql.json")"
 ok "aql"
 
