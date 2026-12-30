@@ -3,11 +3,11 @@
 # must match; CI fails if they drift).
 
 # Product commit consumed by Dockerfile / docker-compose.yml
-# Tag v0.1.7 peels to 52b33d4aa25c3d4f0fc1f56d97ed4dedf78aa79f.
+# Tag v0.1.8 peels to ddac00f85f495b62bd876c332ffb87b88b651797.
 # This is the latest Solum release. Solum docs/BASELINE.md still names the
 # v0.1.0 freeze; this demo follows the release, not that freeze.
 # The default branch may be a documentation commit ahead of this tag.
-Solum-ref=v0.1.7
+Solum-ref=v0.1.8
 
 # Optional local sibling build: `make up-sibling` (docker-compose.sibling.yml)
 # builds ../Solum instead of cloning Solum-ref — use while developing Solum+Demo
